@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/shaswat23062004/leetcodeQuestions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/shaswat23062004/leetcodeQuestions/tree/master/0142-linked-list-cycle-ii) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/shaswat23062004/leetcodeQuestions/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 ## Binary Search
 |  |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/shaswat23062004/leetcodeQuestions/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/shaswat23062004/leetcodeQuestions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/shaswat23062004/leetcodeQuestions/tree/master/0142-linked-list-cycle-ii) |
 ## String
 |  |
 | ------- |
@@ -63,8 +65,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/shaswat23062004/leetcodeQuestions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/shaswat23062004/leetcodeQuestions/tree/master/0142-linked-list-cycle-ii) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/shaswat23062004/leetcodeQuestions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/shaswat23062004/leetcodeQuestions/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
